@@ -2,9 +2,9 @@
 
 **Exercise:** `zipper`
 
-**Mutation introduced:** Updated the example implementation (`Zipper.example.ps1`) to explicitly construct the initial `Tree` and create a zipper with an empty breadcrumb trail. The change does not alter the learner's stub files.
+**Mutation introduced:** Updated the example implementation (`Zipper.example.ps1`) to explicitly pass the input tree's root value and child subtrees to the zipper constructor, along with an empty breadcrumb trail. The change does not alter the learner's stub files.
 
-**Rationale:** The original example omitted a clear construction of the tree, making it harder to reason about the zipper’s behavior. The new example clarifies the `FromTree` process while preserving functional equivalence.
+**Rationale:** Naming the root value, left subtree, right subtree, and empty trail makes the root-focus initialization in `FromTree` easier to follow. The refactor preserves the original behavior.
 
 **Verification:**
 - Regression check script `work/R09-T044/check.py` confirms that hashes of `Zipper.ps1` and `Zipper.tests.ps1` remain unchanged.
